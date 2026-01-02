@@ -1,7 +1,7 @@
-# Interia Sraper Bot
+# Interia Scraper Bot
 
 Prosty, ale skuteczny bot napisany w Pythonie, ktory automatycznie pobiera i analizuje dane
-##Funkcje
+## Funkcje
 -automatyczne laczenie ze strona Interia.
 -Wyciagnie tytulow i linkow przy uzyciu biblioteki BeautifulSoup.
 -Archwizacja wynikow w plikach tekstowych.
